@@ -1,0 +1,4 @@
+# SQLFluff configuration: https://docs.sqlfluff.com/en/stable/configuration/index.html
+[sqlfluff]
+dialect = snowflake
+templater = jinja

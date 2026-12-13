@@ -1,0 +1,12 @@
+practice_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      threads: 8
+      role: PRACTICE_TRANSFORMER
+      warehouse: PRACTICE_WH
+      database: PRACTICE_DB
+      schema: DEV
+      account: ''
+      user: ''

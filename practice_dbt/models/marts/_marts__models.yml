@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: One row per order with the customer's segment, nation and region.
+    columns:
+      - name: order_id
+        description: Primary key of the order.
+        data_tests: [unique, not_null]
+      - name: region_name
+        description: Region of the customer who placed the order.
+        data_tests: [not_null]
+
+  - name: dim_customers
+    description: One row per customer with lifetime order totals (0 if no orders).
+    columns:
+      - name: customer_id
+        description: Primary key of the customer.
+        data_tests: [unique, not_null]
+      - name: lifetime_value
+        description: Sum of total_price across all the customer's orders.
